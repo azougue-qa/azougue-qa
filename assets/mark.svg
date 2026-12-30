@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+  <rect x="14" y="14" width="26" height="26" rx="7" fill="#94FEE1"/>
+  <rect x="6" y="6" width="26" height="26" rx="7" fill="url(#azMarkGrad)"/>
+  <defs>
+    <linearGradient id="azMarkGrad" x1="6" y1="6" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2FE6C1"/>
+      <stop offset="0.45" stop-color="#00C9A7"/>
+      <stop offset="1" stop-color="#0A9E86"/>
+    </linearGradient>
+  </defs>
+</svg>
